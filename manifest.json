@@ -1,0 +1,8 @@
+{
+  "name": "Food Ninja",
+  "short_name": "Food",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffb74d"
+}
